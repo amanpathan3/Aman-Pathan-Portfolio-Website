@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aman Pathan Portfolio</title>
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Nav Bar Section -->
+    <div class="nav">
+        <div class="logo">Portfolio</div>
+        <div class="nav-content">
+            <a href="#home">Home</a>
+            <a href="#skill">Skills</a>
+            <a href="#projects">Projects</a>
+            <!-- <a href="#">About</a> -->
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+    <!-- Home section -->
+    <div class="hero-section" id="home">
+        <div class="image">
+            <img src="SAVE_20240210_010616.jpg" class="img-photo">
+        </div>
+        <div class="profile-content">
+            <h1 class="name">Aman Pathan</h1>
+            <h3 class="typing-text">I'm a <span></span></h3>
+            <p class="personal-data">with strong problem-solving skills and a solid foundation in full‑stack
+                development. Skilled in building scalable web applications using Java, HTML, CSS, JavaScript, and modern
+                frameworks. Experienced in developing functional applications through academic projects and certified in multiple
+                technologies (NPTEL). Passionate about learning new tools and contributing to impactful projects.</p>
+            
+           <a href="Aman Pathan Resume.pdf" target="_blank"><button class="btn-resume">View Resume</button></a>
+           <a href="#contact"><button class="btn-hire">Hire Me</button></a>
+        </div>
+    </div>
+
+    <!--Skill Section-->
+    
+        <div class="skill-section" id="skill"> 
+            <div class="skill-heading">
+                 <h1 class="my-skill-heading">My Skills</h1>
+            </div>
+            <div class="skill-logos">
+                <div class="section1">
+                    <p><i class="fa-brands fa-html5"></i>HTML</p>
+                    <p><i class="fa-brands fa-css3"></i>CSS</p>
+                    <p><i class="fa-brands fa-js"></i>JS</p>
+                    <p><i class="fa-brands fa-java"></i>JAVA</p>
+                    <p><i class="fa-brands fa-python"></i>PYTHON</p>
+                </div>
+                <div class="section2">
+                    <p><i class="fa-brands fa-database"></i>MYSQL</p>
+                    <p><i class="fa-brands fa-github"></i>GIT/GITHUB</p>
+                    <p><i class="fa-brands fa-microsoft"></i>POWERBI</p>
+                    <p><i class="fa-solid fa-tree"></i>DSA</p>
+                    <p><i class="fa-solid fa-book"></i>OOPs</p>
+                </div>
+            </div>
+        </div>
+
+
+    <!--Projects section-->
+    <div class="project-section" id="projects">
+        <div class="project-headline">
+            <h1 class="my-skill-heading">My Projects</h1>
+        </div>
+        <div class="project-content">
+            <div class="project project1">
+                <img src="smartAquatrace.jpg" alt="" class="img1">
+                <p class="project-heading">Smart Aquatrace</p>
+                <p class="project-desc">An innovative IoT based solution designed to monitor Total Dissolved Solid (TDS) level in public water coolers in real time.</p>
+                <a href="https://smart-aquatrace.netlify.app/" target="_blank"><button class="view-project">View Project</button></a>
+            </div>
+            <div class="project project2">
+                <img src="clothShop.webp" alt="" class="img1">
+                <p class="project-heading">Chhatrapati Collection</p>
+                <p class="project-desc">An application for the cloth shop for managing the selling and stocks also for billing purpose.</p>
+                <button class="view-project">View Project</button>
+            </div>
+            <div class="project project3">
+                <img src="Student-Management-System.webp" alt="" class="img1">
+                <p class="project-heading">Student Management System</p>
+                <p class="project-desc">A website for managing the Students details</p>
+                <button class="view-project">View Project</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="contact-section" id="contact">
+        <div class="contact-text">
+            <h1 class="my-skill-heading">Contact Me</h1>
+        </div>
+        <div class="contact-message">
+            <div class="message-text">
+                <div class="text">
+                    <p class="contact-desc">I am always open to discuss new projects, creative ideas, or opportunities to be part of your visions</p>
+                    <p class="contact-type"><i class="fa-solid fa-envelope" style="color: purple;"></i> amanpathan3318@gmail.com</p>
+                    <p class="contact-type"><i class="fa-solid fa-phone" style="color: purple;"></i> +91 8329436810</p>
+                    <p class="contact-type"><i class="fa-solid fa-location-dot" style="color: purple;"></i> Beed MH, India</p>
+                </div>
+                <div class="social-icons">
+                    <a href="https://www.linkedin.com/in/aman-pathan-2b47a5289?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" ><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://github.com/amanpathan3" target="_blank" ><i class="fa-brands fa-github"></i></a>
+                    <a href="https://www.facebook.com/profile.php?id=100058993604550" target="_blank" ><i
+                    class="fa-brands fa-facebook"></i></a>
+                    <a href="https://www.instagram.com/aman_pathan__01/" target="_blank" ><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="message-box">
+                   
+                <form class="contact-form" id="contactform" onsubmit="return false;">
+                    <div class="form-group">
+                      <label for="name">Your Name</label>
+                      <input type="text" id="name" name="name" required placeholder="Enter your name" class="name-input-js">
+                    </div>
+
+                    <div class="form-group">
+                      <label for="email">Your Email</label>
+                     <input type="email" id="email" name="email" required placeholder="Enter your email">
+                    </div>
+
+                    <div class="form-group">
+                      <label for="subject">Subject</label>
+                     <input type="text" id="subject" name="subject" required placeholder="Subject of message">
+                    </div>
+
+                    <div class="form-group">
+                     <label for="message">Your Message</label>
+                     <textarea id="message" name="message" rows="5" required placeholder="Write your message here"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit" onclick="sendMessage()">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </div>
+     <footer>
+        <div class="foot">
+            <div class="panel">
+                <ul>
+                    <a href="#home">About Me</a>
+                    <a href="#skill">Skills</a>
+                    <a href="#projects">Projects</a>
+                    <a href="#contact">Contact</a>
+                </ul>
+            </div>
+            <div class="copyright">
+                &copy Aman Pathan | All Rights Reserved
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js">
+     
+    
+    </script>
+</body>
+</html>
